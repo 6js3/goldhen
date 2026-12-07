@@ -650,7 +650,9 @@ PS4["14.00"] = Object.assign({}, PS4["13.52"], {
  * and they are the only ones written without a check.
  */
 PS4["14.04"] = Object.assign({}, PS4["14.02"], {
-  fw_status: "state=14.04 webkit=inherited-UNVERIFIED kernel=afterglow (wrong offsets)",
+  fw_status:
+    "state=14.04 webkit=inherited-from-14.02 (UNVERIFIED) " +
+    "kernel=afterglow (apm-UAF, own kernel stage, 14.02 offsets) payload=hen.bin|goldhen.bin",
 });
 
 export function offsetsFor(uaString) {
