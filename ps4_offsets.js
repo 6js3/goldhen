@@ -649,10 +649,8 @@ PS4["14.00"] = Object.assign({}, PS4["13.52"], {
  * The kernel addresses are derived, not inherited -- they live in afterglow.js
  * and they are the only ones written without a check.
  */
-PS4["14.02"] = Object.assign({}, PS4["14.00"], {
-  fw_status:
-    "state=14.02 webkit=inherited-from-14.00 (unmeasured, checked at runtime) " +
-    "kernel=afterglow (apm-UAF, own kernel stage) payload=hen.bin|goldhen.bin",
+PS4["14.04"] = Object.assign({}, PS4["14.02"], {
+  fw_status: "state=14.04 webkit=inherited-UNVERIFIED kernel=afterglow (wrong offsets)",
 });
 
 export function offsetsFor(uaString) {
